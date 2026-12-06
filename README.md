@@ -5,4 +5,10 @@
   
   ![꩜](https://komarev.com/ghpvc/?username=TALLYNEO)
 
+🛑 - slow responses
+🌙 - busy / NO response at all
+❓ - looking for chat, int
+
 </div>
+
+
