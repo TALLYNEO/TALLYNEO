@@ -5,9 +5,9 @@
   
   ![꩜](https://komarev.com/ghpvc/?username=TALLYNEO)
 
-🛑 - slow responses
+🌙 - slow responses
 
-🌙 - busy / NO response at all
+🛑 - busy / NO response at all
 
 ❓ - looking for chat, int
 
